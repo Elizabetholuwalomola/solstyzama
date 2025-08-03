@@ -1,0 +1,1113 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solstyz - The Smartwatch Apple Wishes They Built</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aleo:wght@700&family=Inter:wght@400;600;700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.header-section {
+  background-color: var(--color-dark-primary);
+  height: 72px;
+  display: flex;
+  align-items: center;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-logo img {
+  width: 132px;
+  height: 56px;
+}
+.header-nav-list {
+  display: flex;
+  gap: 32px;
+}
+.header-nav-list a {
+  font-size: 18px;
+  line-height: 27px;
+  color: var(--color-text-light);
+  transition: color 0.3s;
+}
+.header-nav-list a:hover {
+  color: var(--color-accent);
+}
+.header-actions {
+  width: 78px; /* To maintain spacing from design */
+}
+
+@media (max-width: 1024px) {
+  .header-nav {
+    display: none; /* Simple hiding for mobile, would need JS for a hamburger menu */
+  }
+  .header-container {
+    justify-content: center;
+  }
+  .header-logo {
+    margin: 0 auto;
+  }
+  .header-actions {
+    display: none;
+  }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  background-image: url('images/af63f74c6063e60cd3ff301bd19682c3dbd9e5fa.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 900px;
+  display: flex;
+  align-items: center;
+}
+.hero-container {
+  display: flex;
+}
+.hero-content {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.hero-headline {
+  font-size: 84px;
+  line-height: 1;
+  letter-spacing: -0.84px;
+  color: var(--color-text-light);
+}
+.hero-subtext {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-text-light);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 600px;
+    text-align: center;
+  }
+  .hero-headline {
+    font-size: 48px;
+  }
+  .hero-subtext {
+    font-size: 18px;
+  }
+}
+
+/* CSS for section section:problem */
+.problem-section {
+  background-color: var(--color-dark-primary);
+  padding: 112px 0;
+}
+.problem-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.problem-content {
+  flex: 1;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.problem-heading {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.48px;
+  color: var(--color-text-light);
+}
+.problem-text {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-text-light);
+}
+.problem-image {
+  flex: 1;
+  max-width: 600px;
+}
+.problem-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .problem-section {
+    padding: 64px 0;
+  }
+  .problem-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* CSS for section section:breakthrough */
+.breakthrough-section {
+  background-color: var(--color-dark-secondary);
+  padding: 112px 0;
+}
+.breakthrough-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.breakthrough-top-content {
+  display: flex;
+  gap: 80px;
+}
+.breakthrough-heading-wrapper {
+  flex: 1;
+}
+.breakthrough-text-wrapper {
+  flex: 1;
+}
+.breakthrough-heading {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.48px;
+  color: var(--color-text-light);
+}
+.breakthrough-text {
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--color-text-light);
+}
+.breakthrough-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .breakthrough-section {
+    padding: 64px 0;
+  }
+  .breakthrough-top-content {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+}
+
+/* CSS for section section:features */
+.features-section {
+  background-color: var(--color-light-primary);
+  color: var(--color-text-dark);
+  padding: 112px 0;
+}
+.features-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.features-content {
+  flex: 1;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.features-heading {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.48px;
+}
+.features-subheading {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px 0;
+}
+.features-list-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.feature-icon {
+  width: 16px;
+  height: 16px;
+}
+.features-image {
+  flex: 1;
+  max-width: 600px;
+}
+.features-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .features-section {
+    padding: 64px 0;
+  }
+  .features-container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .features-list-item {
+    text-align: left;
+  }
+}
+
+/* CSS for section section:monitoring */
+.monitoring-section {
+  background-color: var(--color-dark-primary);
+  padding: 112px 0;
+}
+.monitoring-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.monitoring-title {
+  max-width: 768px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.monitoring-heading {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.monitoring-subheading {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.monitoring-component {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  width: 100%;
+}
+.monitoring-image {
+  flex: 1;
+  max-width: 600px;
+}
+.monitoring-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+.monitoring-tabs {
+  flex: 1;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+}
+.monitoring-tab {
+  padding: 16px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.monitoring-tab.active {
+  background-color: var(--color-dark-secondary);
+  border: 1px solid var(--color-accent);
+}
+.tab-heading {
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -0.4px;
+}
+.tab-text {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .monitoring-section {
+    padding: 64px 0;
+  }
+  .monitoring-heading {
+    font-size: 40px;
+  }
+  .monitoring-component {
+    flex-direction: column;
+  }
+}
+
+/* CSS for section section:capabilities */
+.capabilities-section {
+  background-color: var(--color-light-primary);
+  color: var(--color-text-dark);
+  padding: 112px 0;
+}
+.capabilities-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.capabilities-title {
+  max-width: 768px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.capabilities-heading {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.capabilities-subheading {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.capabilities-component {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  width: 100%;
+}
+.capabilities-tabs {
+  flex: 1;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+}
+.capabilities-tab {
+  padding: 16px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.capabilities-tab.active {
+  background-color: var(--color-text-light);
+  border: 1px solid var(--color-text-dark);
+}
+.tab-heading-dark {
+  font-family: 'Aleo', serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--color-text-dark);
+}
+.tab-text-dark {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text-dark);
+}
+.capabilities-image {
+  flex: 1;
+  max-width: 600px;
+}
+.capabilities-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .capabilities-section {
+    padding: 64px 0;
+  }
+  .capabilities-heading {
+    font-size: 40px;
+  }
+  .capabilities-component {
+    flex-direction: column-reverse;
+  }
+}
+
+/* CSS for section section:audience */
+.audience-section {
+  background-color: var(--color-dark-primary);
+  padding: 112px 0;
+}
+.audience-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.audience-title {
+  max-width: 768px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.audience-heading {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.audience-subheading {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 48px;
+  width: 100%;
+}
+.audience-card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  text-align: center;
+}
+.audience-card img {
+  border-radius: 32px;
+  width: 100%;
+}
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.card-heading {
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -0.4px;
+}
+.card-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .audience-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .audience-section {
+    padding: 64px 0;
+  }
+  .audience-heading {
+    font-size: 40px;
+  }
+  .audience-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CSS for section section:upgrade */
+.upgrade-section {
+  background-image: url('images/ba58f297171ce62be544bf684dc447fceeafa36c.png');
+  background-size: cover;
+  background-position: center;
+  padding: 112px 0;
+}
+.upgrade-container {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+.upgrade-content-left, .upgrade-content-right {
+  flex: 1;
+  max-width: 600px;
+}
+.upgrade-heading {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.upgrade-content-right {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.upgrade-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.upgrade-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.upgrade-list-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.upgrade-icon {
+  width: 16px;
+  height: 16px;
+}
+
+@media (max-width: 768px) {
+  .upgrade-section {
+    padding: 64px 0;
+  }
+  .upgrade-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .upgrade-heading {
+    font-size: 40px;
+  }
+  .upgrade-list-item {
+    text-align: left;
+  }
+}
+
+/* CSS for section section:partners */
+.partners-section {
+  background-color: var(--color-dark-tertiary);
+  padding: 112px 0;
+}
+.partners-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.partners-top-content {
+  display: flex;
+  gap: 80px;
+}
+.partners-heading-wrapper, .partners-list-wrapper {
+  flex: 1;
+  max-width: 600px;
+}
+.partners-heading {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.partners-list-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.partners-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.partners-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.partners-list-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.partners-list-item img {
+  width: 16px;
+  height: 16px;
+}
+.partners-image img {
+  border-radius: 40px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .partners-section {
+    padding: 64px 0;
+  }
+  .partners-top-content {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+  .partners-heading {
+    font-size: 40px;
+  }
+  .partners-list-item {
+    text-align: left;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-section {
+  background-color: var(--color-dark-primary);
+  padding: 112px 0;
+}
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact-title {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-tagline {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.contact-heading {
+  font-size: 60px;
+  line-height: 1;
+  letter-spacing: -0.6px;
+}
+.contact-subheading {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.contact-icon {
+  width: 48px;
+  height: 48px;
+}
+.contact-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-card-heading {
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: -0.4px;
+}
+.contact-card-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.contact-card-link {
+  font-size: 18px;
+  line-height: 1.5;
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+  .contact-card {
+    align-items: center;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 64px 0;
+    text-align: center;
+  }
+  .contact-heading {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:footer */
+.footer-section {
+  background-color: var(--color-dark-tertiary);
+  padding: 80px 0;
+}
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.footer-logo img {
+  width: 84px;
+  height: 32px;
+}
+.footer-nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.footer-nav-list a {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: color 0.3s;
+}
+.footer-nav-list a:hover {
+  color: var(--color-accent);
+}
+.footer-social {
+  display: flex;
+  justify-content: flex-end;
+  min-width: 84px; /* to balance logo */
+}
+.footer-social img {
+  width: 24px;
+  height: 24px;
+}
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer-divider {
+  width: 100%;
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.footer-credits {
+  display: flex;
+  gap: 24px;
+  font-size: 16px;
+  line-height: 1.5;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.footer-credits a {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .footer-nav-list {
+    gap: 24px;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="section-header" class="header-section">
+  <div class="container header-container">
+    <a href="#" class="header-logo">
+      <img src="images/8391f10eb4427d5eeb65d31deef1292795d78ebe.png" alt="Solstyz Company Logo">
+    </a>
+    <nav class="header-nav">
+      <ul class="header-nav-list">
+        <li><a href="#section-hero">Home</a></li>
+        <li><a href="#section-problem">Problem</a></li>
+        <li><a href="#section-breakthrough">Breakthrough</a></li>
+        <li><a href="#section-features">Features</a></li>
+        <li><a href="#section-audience">Use Cases</a></li>
+        <li><a href="#section-partners">What we need</a></li>
+        <li><a href="#section-contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <!-- Actions content goes here if any -->
+    </div>
+  </div>
+</header>
+<section id="section-hero" class="hero-section">
+  <div class="container hero-container">
+    <div class="hero-content">
+      <h1 class="hero-headline">The Smartwatch Apple Wishes They Built.</h1>
+      <p class="hero-subtext">Solstyz™ captures infrasonic signals your Apple Watch can’t, detecting early issues in your heart, lungs, and arteries.<br><br>No wires. No wait times. Just real-time medical intelligence from your wrist.</p>
+    </div>
+  </div>
+</section>
+<section id="section-problem" class="problem-section">
+  <div class="container problem-container">
+    <div class="problem-content">
+      <h2 class="problem-heading">The Problem</h2>
+      <p class="problem-text">Most wearables track steps. They miss what matters. 85% of the world has no access to early cardiac, lung, or fetal screening.<br><br>Solstyz helps close that gap, before symptoms show.</p>
+    </div>
+    <div class="problem-image">
+      <img src="images/f57e6e17fe45bb7d012b7b6a47408f931a36d9d5.png" alt="An artistic representation of a heart combined with a globe.">
+    </div>
+  </div>
+</section>
+<section id="section-breakthrough" class="breakthrough-section">
+  <div class="container breakthrough-container">
+    <div class="breakthrough-top-content">
+      <div class="breakthrough-heading-wrapper">
+        <h2 class="breakthrough-heading">The Breakthrough</h2>
+      </div>
+      <div class="breakthrough-text-wrapper">
+        <p class="breakthrough-text">We went lower. Much lower.<br><br>Solstyz taps into a hidden frequency range — 0.01 to 500 Hz. That’s deeper than any smartwatch, detecting health signals from your heart, lungs, arteries, and unborn child.<br><br>No patches. No probes. Just precision on your wrist.</p>
+      </div>
+    </div>
+    <div class="breakthrough-image">
+      <img src="images/3a1198ae0b9b2b70342770f58f5f09379768985c.png" alt="Diagram showing lungs, heart, and a fetus with a smartwatch on a wrist below.">
+    </div>
+  </div>
+</section>
+<section id="section-features" class="features-section">
+  <div class="container features-container">
+    <div class="features-content">
+      <h2 class="features-heading">What It Does</h2>
+      <p class="features-subheading">Solstyz delivers early health alerts, before symptoms appear:</p>
+      <ul class="features-list">
+        <li class="features-list-item">
+          <img src="images/9203_62200.svg" alt="Icon" class="feature-icon">
+          <p>1. Detects gradual dysfunction in heart, lungs, and arteries</p>
+        </li>
+        <li class="features-list-item">
+          <img src="images/9203_62204.svg" alt="Icon" class="feature-icon">
+          <p>2. Streams data securely to your phone or provider</p>
+        </li>
+        <li class="features-list-item">
+          <img src="images/9203_62208.svg" alt="Icon" class="feature-icon">
+          <p>3. Uses unique infrasonic biomarkers</p>
+        </li>
+        <li class="features-list-item">
+          <img src="images/9203_62212.svg" alt="Icon" class="feature-icon">
+          <p>4. Built for cardiac, respiratory, and remote health use</p>
+        </li>
+      </ul>
+    </div>
+    <div class="features-image">
+      <img src="images/7422db084973ef82727a12b8e142100887d0cdab.png" alt="An elderly couple smiling while shopping.">
+    </div>
+  </div>
+</section>
+<section id="section-monitoring" class="monitoring-section">
+  <div class="container monitoring-container">
+    <div class="monitoring-title">
+      <h2 class="monitoring-heading">Revolutionary Health Monitoring<br>AT YOUR FINGERTIPS</h2>
+      <p class="monitoring-subheading">Clinical-grade diagnostics. Real-time alerts.<br>No wires, no noise, just breakthrough precision, built for daily life.</p>
+    </div>
+    <div class="monitoring-component">
+      <div class="monitoring-image">
+        <img src="images/991b9b2af60034baab90042c900eef6f2e92986c.png" alt="A woman cooking while wearing the Solstyz smartwatch.">
+      </div>
+      <div class="monitoring-tabs">
+        <div class="monitoring-tab active">
+          <h3 class="tab-heading">EARLY DETECTION FROM THE WRIST</h3>
+          <p class="tab-text">Picks up dysfunction weeks, even months, before symptoms appear.</p>
+        </div>
+        <div class="monitoring-tab">
+          <h3 class="tab-heading">ENCRYPTED, CONTINUOUS STREAMING</h3>
+          <p class="tab-text">Always-on, always private. Your health data stays yours.</p>
+        </div>
+        <div class="monitoring-tab">
+          <h3 class="tab-heading">NO GIMMICKS, JUST SIGNAL FIDELITY</h3>
+          <p class="tab-text">Clinical-grade precision in a wearable that actually works.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="section-capabilities" class="capabilities-section">
+  <div class="container capabilities-container">
+    <div class="capabilities-title">
+      <h2 class="capabilities-heading">SEE WHAT OTHERS CAN'T.<br>KNOW WHAT OTHERS MISS</h2>
+      <p class="capabilities-subheading">Solstyz reads deep internal signals, your heart, lungs, and baby’s heartbeat, with real-time clarity.<br><br>Beautiful to wear. Built to protect.</p>
+    </div>
+    <div class="capabilities-component">
+      <div class="capabilities-tabs">
+        <div class="capabilities-tab active">
+          <h3 class="tab-heading-dark">All-in-One Health Monitoring</h3>
+          <p class="tab-text-dark">Track heart, lungs, arteries, and fetal signals, in one device.</p>
+        </div>
+        <div class="capabilities-tab">
+          <h3 class="tab-heading-dark">Encrypted, Real-Time Streaming</h3>
+          <p class="tab-text-dark">Send data to your phone or care team instantly.</p>
+        </div>
+        <div class="capabilities-tab">
+          <h3 class="tab-heading-dark">For Pros and Patients Alike</h3>
+          <p class="tab-text-dark">Clinical-grade for doctors. Effortless for everyday use.</p>
+        </div>
+      </div>
+      <div class="capabilities-image">
+        <img src="images/29473f2a5f473f63932897b48bb56ced6c5037aa.png" alt="Solstyz watch and phone app showing infrasonic wave monitoring.">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="section-audience" class="audience-section">
+  <div class="container audience-container">
+    <div class="audience-title">
+      <h2 class="audience-heading">Who It's For</h2>
+      <p class="audience-subheading">Solstyz™ is built for the people who can’t afford to miss early signals.</p>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <img src="images/8a93b6f997c17f497f88f3a1b09a0779cbd7de0f.png" alt="A pregnant woman holding her belly.">
+        <div class="card-content">
+          <h3 class="card-heading">Mothers</h3>
+          <p class="card-text">Parents tracking fetal heartbeats without wires</p>
+        </div>
+      </div>
+      <div class="audience-card">
+        <img src="images/d6632259ccd8f938836dd54e6496f12c2db1b4cb.png" alt="A man meditating with his hand on his chest.">
+        <div class="card-content">
+          <h3 class="card-heading">Survivors</h3>
+          <p class="card-text">Cardiac patients needing quiet, real-time data</p>
+        </div>
+      </div>
+      <div class="audience-card">
+        <img src="images/6200d4f31c03266dbed71756e8ef75eaf893a478.png" alt="A doctor checking a patient in a rural area.">
+        <div class="card-content">
+          <h3 class="card-heading">Underserved</h3>
+          <p class="card-text">People in rural or underserved areas</p>
+        </div>
+      </div>
+      <div class="audience-card">
+        <img src="images/c833887cdea81efe5f54574588161c801f859281.png" alt="An athlete checking his smartwatch.">
+        <div class="card-content">
+          <h3 class="card-heading">Optimizers</h3>
+          <p class="card-text">Athletes & biohackers seeking deeper insight</p>
+        </div>
+      </div>
+      <div class="audience-card">
+        <img src="images/3c4529b8f3860453d5e8db30133071cf8cf8bc92.png" alt="A female clinician looking at a tablet.">
+        <div class="card-content">
+          <h3 class="card-heading">Clinicians</h3>
+          <p class="card-text">Telehealth providers supporting remote patients</p>
+        </div>
+      </div>
+      <div class="audience-card">
+        <img src="images/ccd1ea760d29052b920c59cb3050b2970e4bd2d3.png" alt="A group of professionals collaborating around a table.">
+        <div class="card-content">
+          <h3 class="card-heading">Builders</h3>
+          <p class="card-text">Innovators building the future of diagnostics</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="section-upgrade" class="upgrade-section">
+  <div class="container upgrade-container">
+    <div class="upgrade-content-left">
+      <h2 class="upgrade-heading">UPGRADE YOUR HEALTH MONITORING</h2>
+    </div>
+    <div class="upgrade-content-right">
+      <p class="upgrade-text">Solstyz tracks what matters, with deeper signals, smarter alerts, and zero friction. This is health monitoring, evolved.</p>
+      <ul class="upgrade-list">
+        <li class="upgrade-list-item">
+          <img src="images/9203_62846.svg" alt="Icon" class="upgrade-icon">
+          <p>Detect health issues before they become serious.</p>
+        </li>
+        <li class="upgrade-list-item">
+          <img src="images/9203_62850.svg" alt="Icon" class="upgrade-icon">
+          <p>Non-invasive fetal monitoring for expectant mothers.</p>
+        </li>
+        <li class="upgrade-list-item">
+          <img src="images/9203_62854.svg" alt="Icon" class="upgrade-icon">
+          <p>Stylish design that fits seamlessly into your lifestyle.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="section-partners" class="partners-section">
+  <div class="container partners-container">
+    <div class="partners-top-content">
+      <div class="partners-heading-wrapper">
+        <h2 class="partners-heading">What We’re Looking For</h2>
+      </div>
+      <div class="partners-list-wrapper">
+        <p class="partners-text">We’re selectively opening early conversations to bring Solstyz to life. If you can help, we want to hear from you.<br><br>Right now, we’re looking for:</p>
+        <ul class="partners-list">
+          <li class="partners-list-item"><img src="images/9203_62906.svg" alt="Icon"><span>Hardware & wearable prototyping partners</span></li>
+          <li class="partners-list-item"><img src="images/9203_62910.svg" alt="Icon"><span>Labs for signal testing & validation</span></li>
+          <li class="partners-list-item"><img src="images/9203_62914.svg" alt="Icon"><span>Clinical collaborators</span></li>
+          <li class="partners-list-item"><img src="images/9203_62918.svg" alt="Icon"><span>Strategic design & manufacturing support</span></li>
+          <li class="partners-list-item"><img src="images/9203_62922.svg" alt="Icon"><span>Seed-stage investors</span></li>
+          <li class="partners-list-item"><img src="images/9203_62926.svg" alt="Icon"><span>Distribution or licensing partners</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="partners-image">
+      <img src="images/29a3cb9eb1bf9dd7eb70a6b3c49c5d207605962d.png" alt="A man working out in a gym, wearing the Solstyz watch.">
+    </div>
+  </div>
+</section>
+<section id="section-contact" class="contact-section">
+  <div class="container contact-container">
+    <div class="contact-title">
+      <span class="contact-tagline">Connect</span>
+      <h2 class="contact-heading">Get in Touch</h2>
+      <p class="contact-subheading">We’d love to hear from you!</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <img src="images/9203_62979.svg" alt="Email icon" class="contact-icon">
+        <div class="contact-card-content">
+          <h3 class="contact-card-heading">Email</h3>
+          <p class="contact-card-text">Reach out for inquiries or support.</p>
+          <a href="mailto:founder@solstyz.com" class="contact-card-link">founder@solstyz.com</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <img src="images/9203_62987.svg" alt="Phone icon" class="contact-icon">
+        <div class="contact-card-content">
+          <h3 class="contact-card-heading">PARTNER WITH US</h3>
+          <p class="contact-card-text">Let’s build the future of wireless sensing together.</p>
+          <a href="#" class="contact-card-link">Explore white-label, distribution, and co-development opportunities.</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <img src="images/9203_62995.svg" alt="Location icon" class="contact-icon">
+        <div class="contact-card-content">
+          <h3 class="contact-card-heading">PRESS & MEDIA</h3>
+          <p class="contact-card-text">Looking to cover Solstyz?</p>
+          <a href="#" class="contact-card-link">Request interviews, images, or briefings.</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="section-footer" class="footer-section">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <a href="#" class="footer-logo">
+        <img src="images/8391f10eb4427d5eeb65d31deef1292795d78ebe.png" alt="Solstyz Company Logo">
+      </a>
+      <nav class="footer-nav">
+        <ul class="footer-nav-list">
+          <li><a href="#section-hero">Home</a></li>
+          <li><a href="#section-problem">Problem</a></li>
+          <li><a href="#section-breakthrough">Breakthrough</a></li>
+          <li><a href="#section-features">Features</a></li>
+          <li><a href="#section-audience">Use Cases</a></li>
+          <li><a href="#section-partners">What We Need</a></li>
+          <li><a href="#section-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/company/solstyz/" target="_blank" rel="noopener noreferrer">
+          <img src="images/9203_62662.svg" alt="LinkedIn icon">
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <hr class="footer-divider">
+      <div class="footer-credits">
+        <span>© 2025 Solstyz. All rights reserved.</span>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
